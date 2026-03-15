@@ -1,0 +1,16 @@
+{
+    "compilerOptions": { // all of this makes for quick-optional compiler change
+        "target": "es2020", // ECM version
+        "module": "commonjs",
+        "esModuleInterop": true, // ignore old-types like express using export
+        "outDir": "./dist", // no idea where this is
+        "rootDir": "src", // folder dir
+        "strict": true,
+        "typeRoots": ["./node_modules/@types", "./types"]
+        // "skipLibCheck": true
+    },
+    "include": ["src/**/*", "types/**/*"],
+    "ts-node": {
+        "files": true
+    }
+}
